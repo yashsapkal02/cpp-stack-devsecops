@@ -1,0 +1,11 @@
+build/
+lib/
+*.zip
+*.deb
+*.rpm
+.vscode/
+vcpkg/
+tests/regression/current/
+tests/regression/diffs/
+security/cppcheck_report.txt
+security/cppcheck_checkers.txt
